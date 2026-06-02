@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color:#f4f4f4;
+}
+header{
+    text-align: center;
+    padding: 7%;
+    color: black;
+}
+main{
+    margin-left: 10%;
+    margin-right: 10%;
+    background-color: #f2bf99;
+    text-align: center;
+    padding: 5px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px #ce8a8a;
+    
+}
+#timer-state{
+    display:inline-block;
+    padding:8px 25px;
+    border-radius:20px;
+    background-color:#f76c5e;
+}
+#timer-clock{
+    font-size: 100px;
+}
+#progress-container{
+    width:80%;
+    height:8px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin:20px auto;
+}
+#progress-bar{
+    width:80%;
+    height:100%;
+    background:#ff6b35;
+    position:relative;
+    transition:width 1s linear;
+}
+
+#progress-bar::after{
+    content:"";
+    position:absolute;
+    right:0;
+    top:50%;
+    transform:translateY(-50%);
+    width:8px;
+    height:18px;
+    border-radius:50%;
+    background:#fcf0f0;
+    box-shadow:
+        0 0 10px #ff6b35,
+        0 0 20px #ff6b35,
+        0 0 30px #ff6b35;
+}
+#buttons{
+    display:flex;
+    justify-content:center;
+    gap:45px;
+    margin-top:20px;
+}
+
+button{
+    border:none;
+    padding:12px 25px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#start-btn{
+    background-color:#2ecc71;
+}
+
+#pause-btn{
+    background-color:#f39c12;
+}
+
+#reset-btn{
+    background-color:#e74c3c;
+}
+#setting{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:7px;
+    margin-top:12px;
+    padding:10px;
+}
+#session{
+    width:90%;
+    max-width: 550px;
+    margin: 20px auto;
+}
+
+#session div{
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#session h2{
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+#session ul{
+    list-style: none;
+}
+
+#session li{
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: #f8f8f8;
+    border-radius: 10px;
+    font-size: 1rem;
+}

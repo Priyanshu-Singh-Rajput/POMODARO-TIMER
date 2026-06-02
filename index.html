@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>POMODARO TIMER</h1>
+        <h3>Focus and Achieve</h3>
+    </header>
+    <main>
+        <div id="timer">
+            <h4 id="timer-state">Focus Time</h4>
+            <h1 id="timer-clock">25:00</h1>
+        </div>
+        <div id="progress-container">
+          <div id="progress-bar"></div>
+        </div>
+        <div id="buttons">
+            <button id="start-btn">Start</button>
+            <button id="pause-btn">pause</button>
+            <button id="reset-btn">reset</button>
+        </div>
+        <session id="setting">
+            <button>-5min</button>
+            <span>25 min</span>
+            <button>+5min</button>
+            <button>-1min</button>
+            <span>5min</span>
+            <button>+1min</button>
+
+        </session>
+    </main>
+    <section id="session">
+        <div>
+            <h2>Today Sessions</h2>
+            <ul>
+                <li>25:00 focus at 3:42</li>
+                <li>25:00 focus at 4:07</li>
+            </ul>
+        </div>
+    </section>
+</body>
+</html>
